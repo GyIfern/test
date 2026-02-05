@@ -1,0 +1,44 @@
+#! /bin/bash
+
+
+function title {
+	 echo "POUR LE VAISSEAU DE VIRGILE"
+}
+
+function text {
+cat << FIN
+
+
+Que vos astres plus clairs gardent mieux du danger,
+Dioscures brillants, divins frères d' Hélène,
+Le poète latin qui veut, au ciel hellène,
+Voir les Cyclades d' or de l'azur émerger.
+
+Que des souffles de l'air, de tous le plus léger,
+Que le doux lapyx, redoublant son haleine,
+D'une brise embaumée enfle la voile pleine
+Et pousse le navire au rivage étranger.
+
+À travers l'Archipel où le dauphin se joue,
+Guidez heureusement le chanteur de Mantoue ;
+Prêtez-lui, fils du Cygne, un fraternel rayon.
+
+La moitié de mon âme est dans la nef fragile
+Qui, sur la mer sacrée où chantait Arion,
+Vers la terre des Dieux porte le grand Virgile.
+
+
+
+FIN
+}
+
+function signature {
+	echo HEREDIA
+}
+
+title
+text
+signature
+
+exit 0
+

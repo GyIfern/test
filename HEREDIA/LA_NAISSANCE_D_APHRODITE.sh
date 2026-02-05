@@ -1,0 +1,44 @@
+#! /bin/bash
+
+
+function title {
+	 echo "LA NAISSANCE D’APHRODITÉ"
+}
+
+function text {
+cat << FIN
+
+
+Avant tout, le Chaos enveloppait les mondes
+Où roulaient sans mesure et l'Espace et le Temps ;
+Puis Gaia, favorable à ses fils les Titans,
+Leur prêta son grand sein aux mamelles fécondes.
+
+Ils tombèrent. Le Styx les couvrit de ses ondes.
+Et jamais, sous l'éther foudroyé, le Printemps
+N'avait fait resplendir les soleils éclatants,
+Ni l'Été généreux mûri les moissons blondes.
+
+Farouches, ignorants des rires et des jeux,
+Les Immortels siégeaient sur l'Olympe neigeux.
+Mais le ciel fit pleuvoir la virile rosée ;
+
+L'Océan s'entr'ouvrit, et dans sa nudité
+Radieuse, émergeant de l'écume embrasée,
+Dans le sang d' Ouranos fleurit Aphrodité.
+
+
+
+FIN
+}
+
+function signature {
+	echo HEREDIA
+}
+
+title
+text
+signature
+
+exit 0
+
